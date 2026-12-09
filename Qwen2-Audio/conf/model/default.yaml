@@ -115,6 +115,7 @@ top_k_sparse_moe: 2 # Top-k for the sparse MoE
 # TTA parameters
 tta_enabled: false # Whether to use Test-Time Augmentation (TTA) at inference
 tta_mode: Null # Mode for the TTA. Currently supported: "spec_augment"
+gaussian_noise_std: 0.0
 greedy_sh_tta: Null # Set to Single to use greedy search for each tta sample (this will override the beam_size, but it need to be used to instead of setting beam size to 1 to avoid HF errors)
 # Or to Double to use beam size 2 for each tta sample
 time_mask_percentage: 0.1 # Time mask percentage for the TTA
